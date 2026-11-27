@@ -1,0 +1,57 @@
+Module 02 Final Project - Complete HTML-Only Website
+Build and validate a professional multi-page website that demonstrates the complete HTML Foundations curriculum without visual-framework shortcuts.
+
+Build one of:
+- Personal portfolio.
+- Small business website.
+- School website.
+- Church or community organisation website.
+- Restaurant website.
+- Technology blog.
+
+Use this minimum structure:
+website/
+index.html
+about.html
+services.html
+blog.html
+contact.html
+images/
+media/
+pages/
+application.html
+README.md
+
+Restrictions:
+- HTML only.
+- No CSS, Bootstrap, Tailwind, JavaScript, React, website builders, generated templates, or inline style attributes.
+- The plain appearance is intentional; reviewers assess structure, meaning, accessibility, and correctness.
+
+Every page must include valid document structure, title, useful metadata, language, semantic landmarks, logical headings, and working navigation.
+
+Across the project demonstrate:
+- Paragraphs, strong importance, emphasis, ordered lists, unordered lists, and a description list.
+- Internal, external, relative, email, and fragment links.
+- Correct child-folder and parent-folder relative paths.
+- Images with appropriate alt text, figure, and figcaption.
+- At least one real data table with caption and header cells.
+- A complete form with text, email, telephone, select, radio, checkbox, textarea, labels, fieldset, legend, constraints, and submit button.
+- Meaningful headings and link labels, semantic landmarks, labelled controls, and keyboard-usable native elements.
+
+Validate every HTML page with the W3C Nu HTML Checker and resolve relevant errors.
+
+README.md must contain:
+- Project name and description.
+- Pages included.
+- HTML features used.
+- What you learned.
+- Challenges encountered.
+- Resources and media licences/attributions.
+
+Submit:
+1. One public repository/project link containing every HTML and asset file.
+2. At least one browser screenshot per page.
+3. Final W3C validation evidence for every HTML page.
+4. The completed README.
+
+This is a compulsory final gate requiring at least 70%. Missing working navigation, cross-folder paths, semantic structure, accessible form labels, appropriate alt text, or validation evidence prevents approval even when other sections are strong. Do not include real passwords, confidential applicant information, secret keys, or private personal files.
